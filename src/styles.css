@@ -1,0 +1,224 @@
+body {
+    background-color: black;
+    color: crimson;
+}
+
+#backGround {
+    background-image: url(./pic/watch.png);
+width: 100vw;
+height: 100vh;
+}
+
+#containerBox  {
+    background-color: rgba(128, 128, 128, 0.329);
+    width: 50vw;
+    height: 70vh;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 10px double red;
+}
+
+button {
+    background-color: goldenrod;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 4rem;
+    width: 100%;
+    height: 4vh;
+}
+
+#lengthContainer {
+    display: flex;
+    width: 100%;
+    height: 5vh;
+}
+
+#break {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    
+}
+
+#break-container {
+    width: 25%;
+    height: 20vh;
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#break-label {
+    background-color: red;
+    color: whitesmoke;
+    font-size: 3vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+#break-buttons {
+    width: 8vw;
+    display: flex;
+    justify-content: space-between;
+}
+
+#break-decrement {
+    width: 4vw;
+}
+
+#break-txt {
+    font-size: 4vh;
+    width: 15vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#break-increment {
+    width: 4vw;
+}
+
+#session-container {
+    width: 25%;
+    height: 20vh;
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#session-label {
+    background-color: red;
+    color: whitesmoke;
+    font-size: 3vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#session-buttons {
+    width: 8vw;
+    display: flex;
+    justify-content: space-between;
+}
+
+#session-decrement {
+    width: 4vw;
+}
+
+#session-timer {
+    font-size: 2vw;
+}
+
+#session-txt {
+    font-size: 4vh;
+    width: 15vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#session-increment {
+    width: 4vw;
+}
+
+#session-timer-container {
+    width: 100%;
+   
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#session-timer-box {
+    background-color: whitesmoke;
+    width: 50%;
+    height: 20vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#session-timer {
+    background-color: red;
+    color: whitesmoke;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#timer-txt {
+    background-color: red;
+    color: whitesmoke;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#button-container {
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+#play {
+    width: 15vh;
+    height: 5vh;
+}
+
+#pause {
+    width: 15vh;
+    height: 5vh;
+}
+
+#repeat {
+    width: 15vh;
+    height: 5vh;
+}
+
+footer {
+    display: flex;
+    background-color: whitesmoke;
+    width: 50%;
+
+}
+
+#spin {
+    color: red;
+    font-size: 1.5vw;
+    animation-name: spin;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotateY(1080deg);
+    }
+}
+
+#snap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
